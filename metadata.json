@@ -1,0 +1,8 @@
+{
+  "name": "Тайный Санта — Новогодний клуб",
+  "description": "Приватное приложение для группового Тайного Санты с анкетами, вишлистом, анонимным чатом",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

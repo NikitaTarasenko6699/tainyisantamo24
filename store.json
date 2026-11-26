@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "seed-alisa",
+      "login": "alisa",
+      "displayName": "Алиса Морозова",
+      "avatarEmoji": "🦊",
+      "avatarColor": "#9F1239",
+      "questionnaire": {
+        "hobbies": "Керамика, настольные игры, прогулки с термосом по зимнему лесу",
+        "favoriteColor": "Хвойный зелёный и винный",
+        "musicGenre": "Инди-фолк и синти-поп",
+        "dreamGift": "Красивая кружка ручной работы или тёплый плед",
+        "dislikes": "Приторно-сладкие духи и статуэтки-пылесборники",
+        "newYearSalad": "Оливье с говядиной и зелёным яблоком",
+        "mondaySavior": "Двойной флэт-уайт и 15 минут тишины",
+        "giftVibe": "cozy",
+        "spiritAnimal": "Лиса в вязаном шарфе, которая греет лапки у камина"
+      },
+      "passwordHash": "5aab8cc168016da684ec629700bc1236:91c0f34ca52e1126840b735ff6b8a791345175347f4c97bf2afb7919ef13c22c95f09582e0be196f59f773078dfbb8c5e02e7de378482d98e7931ea260e9abb9",
+      "passwordVault": "dcb303c8a3a235808c9fd04c:d19056063498315e1a2f7f2b46ae4518:78ttWjlR2y4=",
+      "createdAt": "2026-11-25T17:51:10.766Z",
+      "updatedAt": "2026-11-25T17:51:10.766Z"
+    },
+    {
+      "id": "seed-max",
+      "login": "max",
+      "displayName": "Макс Соколов",
+      "avatarEmoji": "🦌",
+      "avatarColor": "#14532D",
+      "questionnaire": {
+        "hobbies": "Спешелти кофе, винил, вечерние пробежки и киберпанк-комиксы",
+        "favoriteColor": "Графитовый и янтарный",
+        "musicGenre": "Lo-fi хип-хоп, электроника и старый рок",
+        "dreamGift": "Свежеобжаренные зёрна, прикольные носки или гаджет для стола",
+        "dislikes": "Кокос, горький шоколад и ежедневники (уже три пустых лежат)",
+        "newYearSalad": "Мимоза, но чтобы никто не видел, сколько я её съел",
+        "mondaySavior": "Плейлист с бодрым фанком и тёплый круассан",
+        "giftVibe": "practical",
+        "spiritAnimal": "Северный олень в солнечных очках за диджейским пультом"
+      },
+      "passwordHash": "fd31fc12c2ac9835b484bc17d586c300:87149330290c5ed8ef1a696de112d7555c97c53234f868c3c3f7f5049050eb0433203d70e95048ff096033758bd31769b3bf0cc99cb4dfea0d1477dd9af12e46",
+      "passwordVault": "aff68ff626d8466dc3559a39:08cb73ace7c5d82235f5d7f54bd863da:1YFOLr0UOKg=",
+      "createdAt": "2026-11-25T17:51:10.766Z",
+      "updatedAt": "2026-11-25T17:51:10.766Z"
+    },
+    {
+      "id": "seed-lena",
+      "login": "lena",
+      "displayName": "Лена Волкова",
+      "avatarEmoji": "❄️",
+      "avatarColor": "#B45309",
+      "questionnaire": {
+        "hobbies": "Акварель, пленочная фотография, выпечка синнабонов и йога",
+        "favoriteColor": "Сливочный беж и пыльная роза",
+        "musicGenre": "Джаз, босса-нова и рождественский Синатра",
+        "dreamGift": "Ароматическая свеча с деревом, скетчбук или набор вкусного чая",
+        "dislikes": "Арахис (аллергия!) и слишком кислотные цвета",
+        "newYearSalad": "Тазик мандаринов считается салатом?",
+        "mondaySavior": "Какао с маршмеллоу и мем от друзей",
+        "giftVibe": "surprise",
+        "spiritAnimal": "Белый медвежонок, который уронил ёлку, но очень старался"
+      },
+      "passwordHash": "61c56bf9dc1315dc377de343916654e8:3888c80da4f1b3367d84a3fced4fc91f4f267cb7cc2188c5bda2e2f00459675a5619971604feb0932cceec7de32a4b016c9951abaa4125b4dae5452e43395b3f",
+      "passwordVault": "3be9e785c1171505649e8d11:c3bdb2a8df6a8466268b7d70aa654549:BZ7CQOWhkDY=",
+      "createdAt": "2026-11-25T17:51:10.766Z",
+      "updatedAt": "2026-11-25T17:51:10.766Z"
+    }
+  ],
+  "game": {
+    "started": false,
+    "startedAt": null,
+    "pairings": {},
+    "openedBy": []
+  },
+  "wishlist": [
+    {
+      "id": "seed-post-1",
+      "authorId": "seed-alisa",
+      "authorName": "Алиса Морозова",
+      "authorEmoji": "🦊",
+      "title": "Уютный набор: керамическая кружка, свеча и шарф",
+      "description": "Идеальный вариант для тех, кто любит долгие зимние вечера. Кружка толстостенная, долго держит тепло, а свеча пахнет кедром и ванилью.",
+      "price": 12500,
+      "articleOrUrl": "WB-218493021",
+      "imageUrl": "/src/assets/images/wishlist_curated_gift_1795627440603.jpg",
+      "targetNote": "Подойдёт кому угодно из клуба",
+      "likes": [
+        {
+          "userId": "seed-max",
+          "displayName": "Макс Соколов",
+          "avatarEmoji": "🦌"
+        },
+        {
+          "userId": "seed-lena",
+          "displayName": "Лена Волкова",
+          "avatarEmoji": "❄️"
+        }
+      ],
+      "dislikes": [],
+      "comments": [
+        {
+          "id": "seed-comment-1",
+          "postId": "seed-post-1",
+          "authorId": "seed-lena",
+          "authorName": "Лена Волкова",
+          "authorEmoji": "❄️",
+          "text": "Оо, такой подсвечник из латуни просто мечта!",
+          "createdAt": "2026-11-25T17:51:10.766Z"
+        }
+      ],
+      "createdAt": "2026-11-25T17:51:10.766Z",
+      "updatedAt": "2026-11-25T17:51:10.766Z"
+    },
+    {
+      "id": "seed-post-2",
+      "authorId": "seed-max",
+      "authorName": "Макс Соколов",
+      "authorEmoji": "🦌",
+      "title": "Настолка «Бункер» или компактная карточная игра",
+      "description": "Чтобы на нашей новогодней тусовке сразу было во что зарубиться всей компанией. В бюджете до 10 000 тенге — супер вариант.",
+      "price": 8900,
+      "articleOrUrl": "https://ozon.ru/t/example-bunker",
+      "imageUrl": "",
+      "targetNote": "Отличный общий подарок",
+      "likes": [
+        {
+          "userId": "seed-alisa",
+          "displayName": "Алиса Морозова",
+          "avatarEmoji": "🦊"
+        }
+      ],
+      "dislikes": [
+        {
+          "userId": "seed-lena",
+          "displayName": "Лена Волкова",
+          "avatarEmoji": "❄️"
+        }
+      ],
+      "comments": [
+        {
+          "id": "seed-comment-2",
+          "postId": "seed-post-2",
+          "authorId": "seed-alisa",
+          "authorName": "Алиса Морозова",
+          "authorEmoji": "🦊",
+          "text": "Я за! Только не самую сложную, чтобы после оливье правила понять 😄",
+          "createdAt": "2026-11-25T17:51:10.766Z"
+        }
+      ],
+      "createdAt": "2026-11-25T17:51:10.766Z",
+      "updatedAt": "2026-11-25T17:51:10.766Z"
+    }
+  ],
+  "polls": [
+    {
+      "id": "seed-poll-1",
+      "question": "Какой бюджет подарков выбираем на этот Новый год?",
+      "allowMultiple": false,
+      "createdAt": "2026-11-25T17:51:10.766Z",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "До 5 000 ₸",
+          "voters": []
+        },
+        {
+          "id": "opt-2",
+          "text": "5 000 – 10 000 ₸",
+          "voters": [
+            {
+              "userId": "seed-max",
+              "displayName": "Макс Соколов",
+              "avatarEmoji": "🦌"
+            },
+            {
+              "userId": "seed-alisa",
+              "displayName": "Алиса Морозова",
+              "avatarEmoji": "🦊",
+              "votedAt": "2026-11-25T18:32:03.271Z"
+            }
+          ]
+        },
+        {
+          "id": "opt-3",
+          "text": "10 000 – 15 000 ₸",
+          "voters": [
+            {
+              "userId": "seed-lena",
+              "displayName": "Лена Волкова",
+              "avatarEmoji": "❄️"
+            }
+          ]
+        },
+        {
+          "id": "opt-4",
+          "text": "Сюрприз без ограничений",
+          "voters": []
+        }
+      ]
+    }
+  ],
+  "chats": []
+}
